@@ -1,0 +1,7 @@
+*.torrent
+.vscode
+go.mod
+coverage_by_funcs.txt
+bt
+*.txt
+*.iso
